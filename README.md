@@ -9,7 +9,6 @@ which I co-founded and run with a friend. 3,800+ registered users and 170+ paid 
 nine courses. FastAPI and PostgreSQL behind a React frontend, serverless on AWS. We are two people
 and run AI agents for most of the implementation.
 
-
 ### Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
