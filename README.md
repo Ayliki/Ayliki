@@ -4,10 +4,10 @@ Full stack engineer in Vienna. Computer Science at TU Wien, finishing June 2027.
 
 ### Currently
 
-**[VWUPass](https://vwupass.com)**, an exam prep platform for university students in Austria,
-which I build and run with a friend. 1000+ registered users, 60+ paying subscriptions,
-six exam subjects live in three languages. FastAPI and PostgreSQL behind a React frontend, running
-serverless on AWS. I work across all of it, from the CDK stack to the pricing page.
+**[VWUPass](https://vwupass.com)**, an exam prep platform for students applying to Austrian universities,
+which I co-founded and run with a friend. 3,800+ registered users and 170+ paid subscriptions across
+nine courses. FastAPI and PostgreSQL behind a React frontend, serverless on AWS. We are two people
+and run AI agents for most of the implementation.
 
 **Agent tooling.** Three Model Context Protocol servers, one in Python over a production admin
 API and two in TypeScript, so an agent can drive those systems as tools.
