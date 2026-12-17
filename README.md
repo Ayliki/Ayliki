@@ -9,8 +9,6 @@ which I co-founded and run with a friend. 3,800+ registered users and 170+ paid 
 nine courses. FastAPI and PostgreSQL behind a React frontend, serverless on AWS. We are two people
 and run AI agents for most of the implementation.
 
-**Agent tooling.** Three Model Context Protocol servers, one in Python over a production admin
-API and two in TypeScript, so an agent can drive those systems as tools.
 
 ### Stack
 
